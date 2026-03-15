@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+env/
+.env
+
+# Streamlit
+.streamlit/
+
+# Data files — exclude real user data, keep sample CSVs
+# Comment out the lines below if you want to include sample data
+# phq9_results.csv
+# gad7_results.csv
+# who5_results.csv
+# lifestyle_results.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
